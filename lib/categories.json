@@ -1,0 +1,306 @@
+{
+  "order": [
+    "set",
+    "ai",
+    "create",
+    "dl",
+    "find",
+    "tools",
+    "group",
+    "play",
+    "fun",
+    "islam",
+    "info",
+    "vip",
+    "owner",
+    "profil",
+    "downloader",
+    "movies",
+    "search",
+    "stalker",
+    "sticker",
+    "image",
+    "maker",
+    "anime",
+    "audio",
+    "video",
+    "abdulapi",
+    "rich",
+    "shayari",
+    "game",
+    "rpg",
+    "study",
+    "lifestyle",
+    "channel",
+    "premium"
+  ],
+  "meta": {
+    "info": {
+      "icon": "\u2139\ufe0f",
+      "label": "INFO & PROFILE",
+      "desc": "Bot info, profile, help, favorites & donate"
+    },
+    "profil": {
+      "icon": "\ud83d\udc64",
+      "label": "PROFILE",
+      "desc": "Level, energy, registration aur salgirah"
+    },
+    "ai": {
+      "icon": "\ud83e\udd16",
+      "label": "AI",
+      "desc": "AI chat, image generation, voice & character assistants"
+    },
+    "downloader": {
+      "icon": "\ud83d\udce5",
+      "label": "DOWNLOADER",
+      "desc": "Mukhtalif platforms se videos, gane aur tasveerein Download karein"
+    },
+    "movies": {
+      "icon": "\ud83c\udf7f",
+      "label": "MOVIES",
+      "desc": "7StarHD Movie Search, 480p/720p/1080p Download Links, Latest Uploads aur Trailers"
+    },
+    "search": {
+      "icon": "\ud83d\udd0e",
+      "label": "SEARCH",
+      "desc": "Gane, tasveerein, khabrein, wiki aur bohat kuch search karein"
+    },
+    "stalker": {
+      "icon": "\ud83d\udd75\ufe0f",
+      "label": "STALKER",
+      "desc": "Social media profiles aur public accounts check karein"
+    },
+    "sticker": {
+      "icon": "\ud83c\udfa8",
+      "label": "STICKERS",
+      "desc": "Photos, videos aur text se stickers banayein aur edit karein"
+    },
+    "image": {
+      "icon": "\ud83d\uddbc\ufe0f",
+      "label": "IMAGE",
+      "desc": "Photo editing, effects, cards aur canvas"
+    },
+    "maker": {
+      "icon": "\ud83d\udee0\ufe0f",
+      "label": "MAKER",
+      "desc": "Logo, 3D text, effects aur ephoto makers"
+    },
+    "anime": {
+      "icon": "\ud83c\udf38",
+      "label": "ANIME",
+      "desc": "Anime ki tasveerein, maloomat aur tafreeh"
+    },
+    "audio": {
+      "icon": "\ud83c\udfa7",
+      "label": "AUDIO",
+      "desc": "Sound effects, TTS aur music"
+    },
+    "video": {
+      "icon": "\ud83c\udfac",
+      "label": "VIDEO",
+      "desc": "Videos ko cut, reverse, loop, convert aur edit karein"
+    },
+    "tools": {
+      "icon": "\ud83e\uddf0",
+      "label": "TOOLS",
+      "desc": "Utilities, converters, OCR, PDF & study helpers"
+    },
+    "abdulapi": {
+      "icon": "\ud83c\udf10",
+      "label": "ABDUL X TECH API",
+      "desc": "Private ABDUL X TECH API commands (auto-discovered)"
+    },
+    "rich": {
+      "icon": "\u2728",
+      "label": "RICH & HTML",
+      "desc": "Interactive rich HTML cards, dashboards aur apps"
+    },
+    "fun": {
+      "icon": "\ud83d\ude04",
+      "label": "FUN & SHAYARI",
+      "desc": "Jokes, shayari, quotes, anime & random fun"
+    },
+    "shayari": {
+      "icon": "\ud83e\udd40",
+      "label": "SHAYARI",
+      "desc": "Roman Urdu Shayari, Ghazals, Status aur Captions"
+    },
+    "game": {
+      "icon": "\ud83c\udfae",
+      "label": "GAME",
+      "desc": "Mazedar games khelein aur leaderboard par upar jayein"
+    },
+    "rpg": {
+      "icon": "\u2694\ufe0f",
+      "label": "RPG",
+      "desc": "Adventure, survival, jobs, economy aur clans"
+    },
+    "islam": {
+      "icon": "\ud83d\udd4c",
+      "label": "ISLAMIC",
+      "desc": "Quran, hadith, dua, prayer times & tasbeeh"
+    },
+    "study": {
+      "icon": "\ud83d\udcda",
+      "label": "STUDY & CODE",
+      "desc": "Math/Physics Calculators, Coding Cheat Sheets aur Exams"
+    },
+    "lifestyle": {
+      "icon": "\ud83d\udcaa",
+      "label": "LIFESTYLE & BIZ",
+      "desc": "Fitness Calculators, Freelancing, Business aur Pakistan Guides"
+    },
+    "group": {
+      "icon": "\ud83d\udc65",
+      "label": "GROUP MANAGE",
+      "desc": "Group moderation, tags, schedules & group stats"
+    },
+    "channel": {
+      "icon": "\ud83d\udce2",
+      "label": "CHANNEL",
+      "desc": "WhatsApp Channels par post aur manage karein"
+    },
+    "premium": {
+      "icon": "\ud83d\udc8e",
+      "label": "PREMIUM",
+      "desc": "Sirf premium users ke liye khas features"
+    },
+    "owner": {
+      "icon": "\ud83d\udc51",
+      "label": "OWNER",
+      "desc": "Owner-only maintenance, backups & control commands"
+    },
+    "set": {
+      "icon": "\u2699\ufe0f",
+      "label": "ANTI & BOT SETTINGS",
+      "desc": "Anti features, auto features, reply & bot customization"
+    },
+    "create": {
+      "icon": "\ud83c\udfa8",
+      "label": "CREATE & EDIT",
+      "desc": "Stickers, photo editing, makers, audio & video tools"
+    },
+    "dl": {
+      "icon": "\ud83d\udce5",
+      "label": "DOWNLOADS",
+      "desc": "Download videos, songs & media from platforms"
+    },
+    "find": {
+      "icon": "\ud83d\udd0e",
+      "label": "SEARCH",
+      "desc": "Search web, lyrics, dictionary, movies & stalkers"
+    },
+    "play": {
+      "icon": "\ud83c\udfae",
+      "label": "GAMES & RPG",
+      "desc": "Chat games, trivia, RPG & economy commands"
+    },
+    "vip": {
+      "icon": "\ud83d\udc8e",
+      "label": "PREMIUM",
+      "desc": "Exclusive premium member commands"
+    }
+  },
+  "alias": {
+    "profile": "profil",
+    "user": "profil",
+    "download": "downloader",
+    "downloads": "downloader",
+    "movie": "movies",
+    "film": "movies",
+    "talash": "search",
+    "canvas": "image",
+    "tasveerein": "image",
+    "photo": "image",
+    "ephoto": "maker",
+    "colorgrade": "maker",
+    "tts": "audio",
+    "music": "audio",
+    "media": "audio",
+    "converter": "video",
+    "convert": "video",
+    "doc": "tools",
+    "dokumen": "tools",
+    "internet": "tools",
+    "lainnya": "tools",
+    "baqi": "tools",
+    "other": "tools",
+    "others": "tools",
+    "custom": "tools",
+    "\ud83d\udcac protocol & socket router": "tools",
+    "\ud83d\uddbc\ufe0f media & cdn gateway": "tools",
+    "tafreeh": "fun",
+    "random": "fun",
+    "games": "game",
+    "clan": "rpg",
+    "economy": "rpg",
+    "survival": "rpg",
+    "xp": "rpg",
+    "store_autoorder": "rpg",
+    "store": "rpg",
+    "islami": "islam",
+    "islamic": "islam",
+    "religi": "islam",
+    "main": "info",
+    "ui": "info",
+    "general": "info",
+    "root": "info",
+    "jpm": "broadcast",
+    "database": "owner",
+    "testing": "owner",
+    "test": "owner",
+    "\u2699\ufe0f telemetry & meta cloud": "owner",
+    "poetry": "shayari",
+    "quotes": "shayari",
+    "status": "shayari",
+    "coding": "study",
+    "education": "study",
+    "calc": "study",
+    "fitness": "lifestyle",
+    "business": "lifestyle",
+    "health": "lifestyle"
+  },
+  "menuAlias": {
+    "set": "set",
+    "settings": "set",
+    "ai": "ai",
+    "image": "create",
+    "sticker": "create",
+    "maker": "create",
+    "audio": "create",
+    "video": "create",
+    "create": "create",
+    "downloader": "dl",
+    "download": "dl",
+    "dl": "dl",
+    "search": "find",
+    "stalker": "find",
+    "movies": "find",
+    "find": "find",
+    "tools": "tools",
+    "tool": "tools",
+    "study": "tools",
+    "lifestyle": "tools",
+    "rich": "tools",
+    "channel": "tools",
+    "zapi": "tools",
+    "abdulapi": "tools",
+    "group": "group",
+    "game": "play",
+    "games": "play",
+    "rpg": "play",
+    "play": "play",
+    "fun": "fun",
+    "shayari": "fun",
+    "anime": "fun",
+    "islam": "islam",
+    "islamic": "islam",
+    "info": "info",
+    "main": "info",
+    "profil": "info",
+    "profile": "info",
+    "premium": "vip",
+    "vip": "vip",
+    "owner": "owner"
+  }
+}

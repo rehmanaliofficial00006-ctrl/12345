@@ -1,0 +1,3 @@
+// cr: Abdul MD
+// feature izafi Abdul MD (ai/termai-image)
+module.exports = require('../../lib/adapter/e9.js').plugin("ai/termai-image", {"command":["bingimg", "bingcreate", "dalle3", "animediff", "bingedit", "bimg2img", "img2bing", "imageedit", "finding", "clay", "clayfilters", "clayfilter", "toclay", "tozombie", "silverkan", "silverin", "manusiasilver", "emaskan", "goldkan", "manusiaemas", "ironman", "avatar", "navikan", "hulk", "hulkkan", "jadihulk", "zombiefy", "jadi-zombie", "cyberpunk", "cyborg", "robotkan", "tofigur", "jadifigur", "pantai", "dipantai", "jadipantai", "backgroundpantai"],"category":"ai","desc":"Feature bingimg <prompt>","usage":".bingimg"})

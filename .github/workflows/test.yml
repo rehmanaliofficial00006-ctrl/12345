@@ -1,0 +1,33 @@
+name: Abdul MD CI Tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci --omit=optional || npm install --omit=optional
+      - name: Syntax check core & new files
+        run: |
+          node --check bot.js
+          node --check lib/menugroups.js
+          node --check lib/fonts.js
+          node --check lib/menutree.js
+          node --check lib/phase7kit.js
+          node --check lib/phase7-runtime.js
+          node --check lib/donate.js
+          node --check lib/webadmin.js
+          node --check lib/webadmin-ui.js
+          node --check lib/railway-server.js
+          node --check plugins/group/setting.js
+          node --check plugins/info/verifypay.js
+          node --check plugins/owner/payapprove.js
+      - name: Run full test suite
+        run: npm test

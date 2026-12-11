@@ -1,0 +1,661 @@
+{
+  "aifilter": {
+    "primary": "aifilter",
+    "entries": {
+      "anime": {
+        "originalPrimary": "toanime",
+        "delegatePath": "_merged/aifilter/o-toanime.js",
+        "triggers": [
+          "toanime",
+          "anime",
+          "animefy",
+          "ghibli"
+        ]
+      },
+      "cartoon": {
+        "originalPrimary": "tocartoon",
+        "delegatePath": "_merged/aifilter/o-tocartoon.js",
+        "triggers": [
+          "tocartoon",
+          "cartoon",
+          "cartoonify",
+          "tooncartoon"
+        ]
+      },
+      "cermin": {
+        "originalPrimary": "tocermin",
+        "delegatePath": "_merged/aifilter/o-tocermin.js",
+        "triggers": [
+          "tocermin",
+          "tomirror"
+        ]
+      },
+      "chibi": {
+        "originalPrimary": "tochibi",
+        "delegatePath": "_merged/aifilter/o-tochibi.js",
+        "triggers": [
+          "tochibi",
+          "chibi",
+          "chibistyle"
+        ]
+      },
+      "emotebatu": {
+        "originalPrimary": "toemotebatu",
+        "delegatePath": "_merged/aifilter/o-toemotebatu.js",
+        "triggers": [
+          "toemotebatu",
+          "emotebatu",
+          "moai",
+          "tomoai"
+        ]
+      },
+      "figure": {
+        "originalPrimary": "tofigure",
+        "delegatePath": "_merged/aifilter/o-tofigure.js",
+        "triggers": [
+          "tofigure",
+          "figure",
+          "figurestyle"
+        ]
+      },
+      "figure3": {
+        "originalPrimary": "tofigure3",
+        "delegatePath": "_merged/aifilter/o-tofigurine.js",
+        "triggers": [
+          "tofigure3",
+          "figurine3",
+          "bandai3",
+          "actionfigure3"
+        ]
+      },
+      "ghibli": {
+        "originalPrimary": "toghibli",
+        "delegatePath": "_merged/aifilter/o-toghibli.js",
+        "triggers": [
+          "toghibli",
+          "ghiblistyle"
+        ]
+      },
+      "hijab": {
+        "originalPrimary": "tohijab",
+        "delegatePath": "_merged/aifilter/o-tohijab.js",
+        "triggers": [
+          "tohijab",
+          "hijab",
+          "hijabstyle",
+          "addhijab"
+        ]
+      },
+      "island": {
+        "originalPrimary": "toisland",
+        "delegatePath": "_merged/aifilter/o-toisland.js",
+        "triggers": [
+          "toisland",
+          "island",
+          "tropical"
+        ]
+      },
+      "japanese": {
+        "originalPrimary": "tojapanese",
+        "delegatePath": "_merged/aifilter/o-tojapanese.js",
+        "triggers": [
+          "tojapanese",
+          "japanese",
+          "japanesestyle"
+        ]
+      },
+      "manga": {
+        "originalPrimary": "tomanga",
+        "delegatePath": "_merged/aifilter/o-tomanga.js",
+        "triggers": [
+          "tomanga",
+          "manga",
+          "mangafy",
+          "mangastyle"
+        ]
+      },
+      "mekah": {
+        "originalPrimary": "tomekah",
+        "delegatePath": "_merged/aifilter/o-tomekah.js",
+        "triggers": [
+          "tomekah",
+          "mekah",
+          "mecca",
+          "tomecca"
+        ]
+      },
+      "oilpainting": {
+        "originalPrimary": "tooilpainting",
+        "delegatePath": "_merged/aifilter/o-tooilpainting.js",
+        "triggers": [
+          "tooilpainting",
+          "oilpainting",
+          "tooil",
+          "oil"
+        ]
+      },
+      "albino": {
+        "originalPrimary": "toalbino",
+        "delegatePath": "_merged/aifilter/toalbino.js",
+        "triggers": [
+          "toalbino",
+          "albino",
+          "albinostyle"
+        ]
+      },
+      "angel": {
+        "originalPrimary": "toangel",
+        "delegatePath": "_merged/aifilter/toangel.js",
+        "triggers": [
+          "toangel"
+        ]
+      },
+      "aquaman": {
+        "originalPrimary": "toaquaman",
+        "delegatePath": "_merged/aifilter/toaquaman.js",
+        "triggers": [
+          "toaquaman"
+        ]
+      },
+      "babi": {
+        "originalPrimary": "tobabi",
+        "delegatePath": "_merged/aifilter/tobabi.js",
+        "triggers": [
+          "tobabi"
+        ]
+      },
+      "batman": {
+        "originalPrimary": "tobatman",
+        "delegatePath": "_merged/aifilter/tobatman.js",
+        "triggers": [
+          "tobatman"
+        ]
+      },
+      "bear": {
+        "originalPrimary": "tobear",
+        "delegatePath": "_merged/aifilter/tobear.js",
+        "triggers": [
+          "tobear"
+        ]
+      },
+      "blackpanther": {
+        "originalPrimary": "toblackpanther",
+        "delegatePath": "_merged/aifilter/toblackpanther.js",
+        "triggers": [
+          "toblackpanther"
+        ]
+      },
+      "botak": {
+        "originalPrimary": "tobotak",
+        "delegatePath": "_merged/aifilter/tobotak.js",
+        "triggers": [
+          "tobotak"
+        ]
+      },
+      "captainamerica": {
+        "originalPrimary": "tocaptainamerica",
+        "delegatePath": "_merged/aifilter/tocaptainamerica.js",
+        "triggers": [
+          "tocaptainamerica"
+        ]
+      },
+      "centaur": {
+        "originalPrimary": "tocentaur",
+        "delegatePath": "_merged/aifilter/tocentaur.js",
+        "triggers": [
+          "tocentaur"
+        ]
+      },
+      "cyan": {
+        "originalPrimary": "tocyan",
+        "delegatePath": "_merged/aifilter/tocyan.js",
+        "triggers": [
+          "tocyan"
+        ]
+      },
+      "devil": {
+        "originalPrimary": "todevil",
+        "delegatePath": "_merged/aifilter/todevil.js",
+        "triggers": [
+          "todevil"
+        ]
+      },
+      "dino": {
+        "originalPrimary": "todino",
+        "delegatePath": "_merged/aifilter/todino.js",
+        "triggers": [
+          "todino"
+        ]
+      },
+      "dracula": {
+        "originalPrimary": "todracula",
+        "delegatePath": "_merged/aifilter/todracula.js",
+        "triggers": [
+          "todracula"
+        ]
+      },
+      "dragon": {
+        "originalPrimary": "todragon",
+        "delegatePath": "_merged/aifilter/todragon.js",
+        "triggers": [
+          "todragon"
+        ]
+      },
+      "dwarf": {
+        "originalPrimary": "todwarf",
+        "delegatePath": "_merged/aifilter/todwarf.js",
+        "triggers": [
+          "todwarf"
+        ]
+      },
+      "eagle": {
+        "originalPrimary": "toeagle",
+        "delegatePath": "_merged/aifilter/toeagle.js",
+        "triggers": [
+          "toeagle"
+        ]
+      },
+      "elf": {
+        "originalPrimary": "toelf",
+        "delegatePath": "_merged/aifilter/toelf.js",
+        "triggers": [
+          "toelf"
+        ]
+      },
+      "fairy": {
+        "originalPrimary": "tofairy",
+        "delegatePath": "_merged/aifilter/tofairy.js",
+        "triggers": [
+          "tofairy"
+        ]
+      },
+      "flash": {
+        "originalPrimary": "toflash",
+        "delegatePath": "_merged/aifilter/toflash.js",
+        "triggers": [
+          "toflash"
+        ]
+      },
+      "fox": {
+        "originalPrimary": "tofox",
+        "delegatePath": "_merged/aifilter/tofox.js",
+        "triggers": [
+          "tofox"
+        ]
+      },
+      "frankenstein": {
+        "originalPrimary": "tofrankenstein",
+        "delegatePath": "_merged/aifilter/tofrankenstein.js",
+        "triggers": [
+          "tofrankenstein"
+        ]
+      },
+      "ghost": {
+        "originalPrimary": "toghost",
+        "delegatePath": "_merged/aifilter/toghost.js",
+        "triggers": [
+          "toghost"
+        ]
+      },
+      "giant": {
+        "originalPrimary": "togiant",
+        "delegatePath": "_merged/aifilter/togiant.js",
+        "triggers": [
+          "togiant"
+        ]
+      },
+      "griffin": {
+        "originalPrimary": "togriffin",
+        "delegatePath": "_merged/aifilter/togriffin.js",
+        "triggers": [
+          "togriffin"
+        ]
+      },
+      "kartun": {
+        "originalPrimary": "tokartun",
+        "delegatePath": "_merged/aifilter/tokartun.js",
+        "triggers": [
+          "tokartun"
+        ]
+      },
+      "lion": {
+        "originalPrimary": "tolion",
+        "delegatePath": "_merged/aifilter/tolion.js",
+        "triggers": [
+          "tolion"
+        ]
+      },
+      "manhwa": {
+        "originalPrimary": "tomanhwa",
+        "delegatePath": "_merged/aifilter/tomanhwa.js",
+        "triggers": [
+          "tomanhwa"
+        ]
+      },
+      "medusa": {
+        "originalPrimary": "tomedusa",
+        "delegatePath": "_merged/aifilter/tomedusa.js",
+        "triggers": [
+          "tomedusa"
+        ]
+      },
+      "minotaur": {
+        "originalPrimary": "tominotaur",
+        "delegatePath": "_merged/aifilter/tominotaur.js",
+        "triggers": [
+          "tominotaur"
+        ]
+      },
+      "monyet": {
+        "originalPrimary": "tomonyet",
+        "delegatePath": "_merged/aifilter/tomonyet.js",
+        "triggers": [
+          "tomonyet"
+        ]
+      },
+      "naruto": {
+        "originalPrimary": "tonaruto",
+        "delegatePath": "_merged/aifilter/tonaruto.js",
+        "triggers": [
+          "tonaruto"
+        ]
+      },
+      "pacar": {
+        "originalPrimary": "topacar",
+        "delegatePath": "_merged/aifilter/topacar.js",
+        "triggers": [
+          "topacar"
+        ]
+      },
+      "panda": {
+        "originalPrimary": "topanda",
+        "delegatePath": "_merged/aifilter/topanda.js",
+        "triggers": [
+          "topanda"
+        ]
+      },
+      "peacock": {
+        "originalPrimary": "topeacock",
+        "delegatePath": "_merged/aifilter/topeacock.js",
+        "triggers": [
+          "topeacock"
+        ]
+      },
+      "phoenix": {
+        "originalPrimary": "tophoenix",
+        "delegatePath": "_merged/aifilter/tophoenix.js",
+        "triggers": [
+          "tophoenix"
+        ]
+      },
+      "rocket": {
+        "originalPrimary": "torocket",
+        "delegatePath": "_merged/aifilter/torocket.js",
+        "triggers": [
+          "torocket"
+        ]
+      },
+      "satan": {
+        "originalPrimary": "tosatan",
+        "delegatePath": "_merged/aifilter/tosatan.js",
+        "triggers": [
+          "tosatan"
+        ]
+      },
+      "skeleton": {
+        "originalPrimary": "toskeleton",
+        "delegatePath": "_merged/aifilter/toskeleton.js",
+        "triggers": [
+          "toskeleton"
+        ]
+      },
+      "spiderman": {
+        "originalPrimary": "tospiderman",
+        "delegatePath": "_merged/aifilter/tospiderman.js",
+        "triggers": [
+          "tospiderman"
+        ]
+      },
+      "starlord": {
+        "originalPrimary": "tostarlord",
+        "delegatePath": "_merged/aifilter/tostarlord.js",
+        "triggers": [
+          "tostarlord"
+        ]
+      },
+      "superman": {
+        "originalPrimary": "tosuperman",
+        "delegatePath": "_merged/aifilter/tosuperman.js",
+        "triggers": [
+          "tosuperman"
+        ]
+      },
+      "tiger": {
+        "originalPrimary": "totiger",
+        "delegatePath": "_merged/aifilter/totiger.js",
+        "triggers": [
+          "totiger"
+        ]
+      },
+      "troll": {
+        "originalPrimary": "totroll",
+        "delegatePath": "_merged/aifilter/totroll.js",
+        "triggers": [
+          "totroll"
+        ]
+      },
+      "unicorn": {
+        "originalPrimary": "tounicorn",
+        "delegatePath": "_merged/aifilter/tounicorn.js",
+        "triggers": [
+          "tounicorn"
+        ]
+      },
+      "vampire": {
+        "originalPrimary": "tovampire",
+        "delegatePath": "_merged/aifilter/tovampire.js",
+        "triggers": [
+          "tovampire"
+        ]
+      },
+      "werewolf": {
+        "originalPrimary": "towerewolf",
+        "delegatePath": "_merged/aifilter/towerewolf.js",
+        "triggers": [
+          "towerewolf"
+        ]
+      },
+      "winged": {
+        "originalPrimary": "towinged",
+        "delegatePath": "_merged/aifilter/towinged.js",
+        "triggers": [
+          "towinged"
+        ]
+      },
+      "wizard": {
+        "originalPrimary": "towizard",
+        "delegatePath": "_merged/aifilter/towizard.js",
+        "triggers": [
+          "towizard"
+        ]
+      },
+      "wolverine": {
+        "originalPrimary": "towolverine",
+        "delegatePath": "_merged/aifilter/towolverine.js",
+        "triggers": [
+          "towolverine"
+        ]
+      },
+      "brooklyn": {
+        "originalPrimary": "tobrooklyn",
+        "delegatePath": "_merged/aifilter/tobrooklyn.js",
+        "triggers": [
+          "tobrooklyn",
+          "brooklyn",
+          "filterbrooklyn"
+        ]
+      },
+      "blonde": {
+        "originalPrimary": "toblonde",
+        "delegatePath": "_merged/aifilter/toblonde.js",
+        "triggers": [
+          "toblonde"
+        ]
+      },
+      "sdmtinggi": {
+        "originalPrimary": "tosdmtinggi",
+        "delegatePath": "_merged/aifilter/tosdmtinggi.js",
+        "triggers": [
+          "tosdmtinggi",
+          "tosdm",
+          "dmtinggi"
+        ]
+      },
+      "jadul": {
+        "originalPrimary": "tojadul",
+        "delegatePath": "_merged/aifilter/tojadul.js",
+        "triggers": [
+          "tojadul",
+          "jadul",
+          "burikjadul",
+          "oldvhs"
+        ]
+      }
+    }
+  },
+  "tocolor": {
+    "primary": "tocolor",
+    "entries": {
+      "black": {
+        "originalPrimary": "toblack",
+        "delegatePath": "_merged/tocolor/o-toblack.js",
+        "triggers": [
+          "toblack",
+          "black",
+          "hitam"
+        ]
+      },
+      "white": {
+        "originalPrimary": "putihkan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "towhite"
+        ]
+      },
+      "red": {
+        "originalPrimary": "merahkan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "tored"
+        ]
+      },
+      "green": {
+        "originalPrimary": "hijaukan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "togreen"
+        ]
+      },
+      "blue": {
+        "originalPrimary": "birukan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "toblue"
+        ]
+      },
+      "yellow": {
+        "originalPrimary": "kuningkan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "toyellow"
+        ]
+      },
+      "purple": {
+        "originalPrimary": "ungukan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "topurple"
+        ]
+      },
+      "orange": {
+        "originalPrimary": "orenkan",
+        "delegatePath": "plugins/ai/termai-image.js",
+        "triggers": [
+          "toorange"
+        ]
+      }
+    }
+  },
+  "character": {
+    "primary": "character",
+    "entries": {
+      "bocchi": {
+        "originalPrimary": "bocchi",
+        "delegatePath": "_merged/character/bocchi.js",
+        "triggers": [
+          "bocchi",
+          "bocchiai"
+        ]
+      },
+      "furina": {
+        "originalPrimary": "furina",
+        "delegatePath": "_merged/character/furina.js",
+        "triggers": [
+          "furina"
+        ]
+      },
+      "hutao": {
+        "originalPrimary": "hutao",
+        "delegatePath": "_merged/character/hutao.js",
+        "triggers": [
+          "hutao",
+          "hutaoai"
+        ]
+      },
+      "kimi": {
+        "originalPrimary": "kimi",
+        "delegatePath": "_merged/character/kimi.js",
+        "triggers": [
+          "kimi"
+        ]
+      },
+      "mahiru": {
+        "originalPrimary": "mahiru",
+        "delegatePath": "_merged/character/mahiru.js",
+        "triggers": [
+          "mahiru"
+        ]
+      },
+      "makima": {
+        "originalPrimary": "makima",
+        "delegatePath": "_merged/character/makima.js",
+        "triggers": [
+          "makima"
+        ]
+      },
+      "mikasa": {
+        "originalPrimary": "mikasa",
+        "delegatePath": "_merged/character/mikasa.js",
+        "triggers": [
+          "mikasa"
+        ]
+      },
+      "nijika": {
+        "originalPrimary": "nijika",
+        "delegatePath": "_merged/character/nijika.js",
+        "triggers": [
+          "nijika",
+          "nijikaai"
+        ]
+      },
+      "oguri": {
+        "originalPrimary": "oguri",
+        "delegatePath": "_merged/character/oguricap.js",
+        "triggers": [
+          "oguri",
+          "oguricap"
+        ]
+      }
+    }
+  }
+}

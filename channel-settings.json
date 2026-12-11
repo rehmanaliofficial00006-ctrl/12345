@@ -1,0 +1,14 @@
+{
+  "channels": [
+    {
+      "id": "ch_1",
+      "name": "Abdul MD",
+      "link": "https://whatsapp.com/channel/0029Vb7JOvhEwEjnQgO8Ui3d",
+      "jid": "120363424132521336@newsletter"
+    }
+  ],
+  "defaultId": "ch_1",
+  "showMenuButton": true,
+  "showForwardLabel": true,
+  "forwardScope": "menu"
+}
